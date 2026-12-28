@@ -374,3 +374,7 @@ body:not(.dangphat) .tgi{animation-play-state:paused}
 @media(max-width:600px){#gt>p{padding-right:104px;line-height:1.3}}
 #phat1{height:44px;bottom:12px}@media(min-width:601px){#gt{padding:16px 4% 62px}#gt h2{margin:clamp(6px,2cqh,18px) 0 2px}#gt li{font-size:16px;line-height:1.35;padding-top:2px;padding-bottom:2px}#gt li::before{top:5px}#gt ul{max-width:80%}#gt dl{max-width:84%;gap:3px 30px;margin-top:clamp(6px,2cqh,18px)}#gt dt{font-size:14.5px;line-height:1.3}#gt dd{font-size:15.5px;line-height:1.3}}
 @media(max-width:600px){#phat1{bottom:10px}#gt{padding-bottom:58px}#gt>p{min-height:36px}#gt dl{margin-top:5px;gap:3px 14px}}
+
+.ruongkhoai,.hoicho{background:url(anh/giay.webp),linear-gradient(#b9d8d6,#f1e6c4 62%,#cfd3a0 62%);background-blend-mode:multiply}
+.ruongkhoai .giua>s{background:url(anh/giay.webp),linear-gradient(#98a35f 0 30px,#a97b50 30px);background-blend-mode:multiply}
+.hoicho .giua>s{background:url(anh/giay.webp),linear-gradient(#c9ab7c 0 34px,#d8bd8a 34px);background-blend-mode:multiply}
