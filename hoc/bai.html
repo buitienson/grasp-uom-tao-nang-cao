@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Khóa ươm tạo nâng cao | GRASP</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="hoc.css"></head><body>
+<header><a href="?b=1">GRASP <small>Khóa ươm tạo nâng cao</small></a><select id="chon" aria-label="Chọn bài học"></select></header>
+<div id="app">
+<nav id="trai" aria-label="Nội dung bài học"><p id="dauMuc"><b>Nội dung bài học</b><span id="td"></span></p><div id="muc"></div></nav>
+<div class="keo" id="k1" role="separator" aria-orientation="vertical" aria-label="Kéo để đổi độ rộng cột nội dung" tabindex="0"><button type="button" aria-label="Ẩn hoặc hiện cột nội dung"></button></div>
+<main id="giua"><div id="san"><div id="tam"><div id="hinh"></div><p id="phude"></p><img id="lg" src="anh/logo-grasp.webp" alt="GRASP Education"></div><button id="phat1" type="button"></button><section id="gt" aria-label="Thông tin bài học"></section><section id="hoi" hidden></section></div>
+<div id="dk"><button id="bPhat" type="button">Phát</button><button id="bLui" type="button" aria-label="Lùi một đoạn"></button><button id="bToi" type="button" aria-label="Tới một đoạn"></button><div id="dai"><input id="tua" type="range" min="0" max="1000" value="0" aria-label="Vị trí trong bài học"><img id="ngdi" alt="" src="nv/nhi-ghi.webp"></div><span id="gio"></span><select id="toc" aria-label="Tốc độ"><option value=".75">0,75x</option><option value="1" selected>1x</option></select><button id="bTieng" type="button" aria-pressed="true">Tiếng</button><button id="bPd" type="button" aria-pressed="true">Phụ đề</button><button id="bTm" type="button" aria-label="Toàn màn hình"></button></div><section id="ghi" aria-label="Ghi chú"><div id="oGhi"><textarea id="gc" rows="1" aria-label="Ghi chú của bạn" placeholder="Ghi chú, Enter để lưu"></textarea><button id="bGhi" type="button">Lưu ghi chú</button><button id="bTai" type="button">Tải về</button></div><ul id="dsGhi"></ul></section><p id="bao" role="status" hidden></p></main>
+<div class="keo" id="k2" role="separator" aria-orientation="vertical" aria-label="Kéo để đổi độ rộng cột tài liệu" tabindex="0"><button type="button" aria-label="Ẩn hoặc hiện cột tài liệu"></button></div>
+<aside id="phai"><div role="tablist" id="the"><button type="button" role="tab" data-p="loi" aria-selected="true">Lời giảng</button><button type="button" role="tab" data-p="tn" aria-selected="false">Thuật ngữ</button><button type="button" role="tab" data-p="ng" aria-selected="false">Nguồn</button></div><div id="pLoi"></div><div id="pTn" hidden></div><div id="pNg" hidden></div></aside>
+</div>
+<script src="mo.js"></script><script src="mau.js"></script><script src="ds.js"></script><script src="anh.js"></script><script src="icon.js"></script><script src="do.js"></script><script src="canh.js"></script><script src="hinh.js"></script><script src="tt.js"></script><script src="may.js"></script>
+</body></html>
