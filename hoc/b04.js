@@ -82,7 +82,7 @@ V('Vy','Nhưng mình nhìn là biết lát nào của mình ngay. Mình thái m�
 V('Đạt','Cậu mà biết thì mặt cậu nó hiện hết lên. Cậu đứng ngoài mời khách thôi, đừng lại gần người đang ăn.'),
 V('Vy','Đứng xa bao nhiêu thì được?'),
 V('Đạt','Xa tới lúc cậu không hỏi được câu ngon không cô ơi.'),
-S('Khánh ngồi sau tấm bìa xếp đĩa, đậy nắp lại rồi mới đưa ra. Nhi bưng đĩa cho khách, để khách tự mở, còn mình quay đi chỗ khác. Người đưa mẫu mà lỡ cười một cái là người ăn đã đoán được nên khen bên nào.',{k:'luong',t:'Các bước đưa đĩa khoai để giấu tên mẫu',m:[{ai:'Khánh',i:'diakhoai',t:'Xếp đĩa sau bìa',p:'Biết mã, không gặp khách'},{ai:'Nhi',i:'tay',t:'Bưng đĩa đậy nắp',p:'Không biết trong đĩa thế nào'},{ai:'Khách',i:'nguoi',t:'Tự mở, tự ăn',p:'Chỉ thấy hai mã số'},{ai:'Đạt',i:'giay',t:'Nhận phiếu',p:'Không hỏi thêm câu nào'}]}),
+S('Khánh ngồi sau tấm bìa xếp đĩa, đậy nắp lại rồi mới đưa ra. Nhi bưng đĩa cho khách, để khách tự mở, còn mình quay đi chỗ khác. Người đưa mẫu mà lỡ cười một cái là người ăn đã đoán được nên khen bên nào.',{k:'luong',t:'Các bước giấu tên mẫu',m:[{ai:'Khánh',i:'diakhoai',t:'Xếp đĩa sau bìa',p:'Biết mã, không gặp khách'},{ai:'Nhi',i:'tay',t:'Bưng đĩa đậy nắp',p:'Không biết trong đĩa thế nào'},{ai:'Khách',i:'nguoi',t:'Tự mở, tự ăn',p:'Chỉ thấy hai mã số'},{ai:'Đạt',i:'giay',t:'Nhận phiếu',p:'Không hỏi thêm câu nào'}]}),
 V('Vy','Cô ơi, mời cô ăn thử khoai ạ! Không mất tiền đâu cô.',{c:'cho',ai:["nhi", "vy", "bangoai"],di:99}),
 V('Nhi','Dạ, trước khi ăn cho cháu hỏi, cô có dị ứng gì không ạ? Máy sấy nhà cháu có sấy lạc, còn gói kia thì có thể lẫn hạt điều.'),
 V('Bà ngoại','Hỏi trước thế mới phải. Nhỡ cô ấy cầm lên ăn rồi mới hỏi thì muộn.'),

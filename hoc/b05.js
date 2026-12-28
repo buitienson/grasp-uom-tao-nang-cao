@@ -162,7 +162,7 @@ S('Có những xưởng thì phải mua máy trước rồi mới làm được 
 V('Đạt','Một cái muỗng có một nghìn ba thôi á? Thế ép bao nhiêu cái mới đủ tiền máy?',{c:'thn',ai:["hien", "dat"]}),
 V('Cô Hiền','Em chia thử đi. Giả sử tới lúc máy hỏng thì làm được một trăm nghìn cái.'),
 V('Đạt','Năm trăm triệu chia một trăm nghìn... mỗi cái gánh năm nghìn. Đắt hơn cả cái muỗng rồi cô ơi!'),
-S('Phải tới một triệu cái thì tiền máy mới còn 500 đồng mỗi cái. Mà mo cau chỉ thu được từ tháng 3 đến tháng 9, năm tháng còn lại thì không thu được mo. Các bạn định mua máy thì chia thử kiểu này trước, xem mình có bán nổi từng ấy cái không.',{k:'cot',t:'Tiền máy chia cho mỗi cái, nếu làm được',max:5000,m:[['100.000 cái',5000,'5.000 đồng'],['500.000 cái',1000,'1.000 đồng'],['1.000.000 cái',500,'500 đồng']],ng:'tiền máy gần 500 triệu theo VnBusiness; số cái là giả định để tính'}),
+S('Phải tới một triệu cái thì tiền máy mới còn 500 đồng mỗi cái. Mà mo cau chỉ thu được từ tháng 3 đến tháng 9, năm tháng còn lại thì không thu được mo. Các bạn định mua máy thì chia thử kiểu này trước, xem mình có bán nổi từng ấy cái không.',{k:'cot',t:'Tiền máy chia cho mỗi cái, nếu làm được',max:5000,m:[['100.000 cái',5000,'5.000 đồng'],['500.000 cái',1000,'1.000 đồng'],['1.000.000 cái',500,'500 đồng']],ng:'tiền máy theo VnBusiness; số cái giả định'}),
 V('Nhi','Vậy nhóm mình cứ làm mẻ nhỏ đã. Trong lúc ấy mình gọi hỏi kỹ chỗ sấy thuê, xem mẻ 20 ki lô có làm được không.',{c:'thn',ai:["vy", "nhi", "dat"],tu:{"vy": "ngoi", "nhi": "ngoi"}}),
 V('Vy','Làm mẻ nhỏ thì gói nào cũng đắt, mà mình cũng chưa được bán.'),
 V('Nhi','Ừ, đắt thật. Nhưng lỡ hỏng thì mất sáu ki lô khoai, chứ hỏng cả mẻ to thì sáu mươi ki lô đấy.'),
