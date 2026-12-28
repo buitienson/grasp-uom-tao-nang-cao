@@ -366,3 +366,6 @@ body:not(.dangphat) .tgi{animation-play-state:paused}
 @media(prefers-reduced-motion:reduce){.lp,.bd,.tn.vao,.dungC .mon img{animation:none!important}}
 /* dải đồi giấy sau trang bảng, thẻ */
 .khung:not(:has(.cg,.dl0,.bia))::before{content:"";position:absolute;z-index:-1;left:0;right:0;bottom:0;height:210px;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1600 210' preserveAspectRatio='none'%3E%3Cpath d='M0 96C220 20 420 130 700 78S1240 30 1600 104V210H0Z' fill='%23d9a441' fill-opacity='.16'/%3E%3Cpath d='M0 150C260 84 520 176 820 126S1320 96 1600 142V210H0Z' fill='%23356b52' fill-opacity='.16'/%3E%3Cpath d='M0 186C300 140 640 206 980 168S1420 150 1600 180V210H0Z' fill='%23356b52' fill-opacity='.2'/%3E%3C/svg%3E") 0 100%/100% 100% no-repeat}.khung{isolation:isolate}
+
+/* luồng trên điện thoại: hình nằm bên phải thẻ, bốn bước vẫn vừa màn */
+.doc .lg2{gap:22px!important}.doc .lg2>div{position:relative;padding-right:130px!important}.doc .lg2 .do{position:absolute;right:20px;top:50%;margin-top:-44px;width:88px!important;height:88px!important}

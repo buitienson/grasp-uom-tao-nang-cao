@@ -13,7 +13,7 @@ body>header{height:56px;background:var(--blue);filter:none;border-bottom:3px sol
 #muc [aria-current],#muc [aria-current]:hover{background:var(--blue);box-shadow:inset 4px 0 0 var(--sun)}#muc [aria-current] small{color:#fff!important;filter:none}
 .keo button,#dk button,#dk select,#oGhi button,.nut,#dk button:nth-child(even){border-radius:4px;background:var(--giay);box-shadow:0 0 0 1px var(--line);transition:none}
 #dk button:hover:enabled,#oGhi button:hover,.nut:hover{transform:none;box-shadow:0 0 0 1px var(--blue)}#dk #bPhat{border-radius:4px;background:var(--blue);color:#fff}.nut{background:var(--blue)}.nut.phu2{background:#fff;box-shadow:0 0 0 1px #a5b0b8}
-#dk [aria-pressed=true]{background:var(--soft);color:var(--blue);box-shadow:0 0 0 1px var(--blue)}
+#dk [aria-pressed=true],#dk button[aria-pressed=true]:nth-child(n){background:var(--soft);color:var(--blue);box-shadow:0 0 0 1px var(--blue)}
 #dai img{display:none}#tua::-webkit-slider-runnable-track{height:6px;border-radius:3px;box-shadow:none;background:linear-gradient(90deg,var(--sun) var(--xa,0%),#ccd2d8 var(--xa,0%))}#tua::-webkit-slider-thumb{margin-top:-6px}
 #tua::-moz-range-track{height:6px;border-radius:3px}
 #phat1{border-radius:50%;background:var(--blue);box-shadow:0 0 0 5px #fff,0 8px 18px rgba(10,20,30,.3)}

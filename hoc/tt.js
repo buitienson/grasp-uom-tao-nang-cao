@@ -113,7 +113,7 @@ hoi:['hien',['Đọc tình huống và câu hỏi','Bấm một phương án','C
 sadien:['vy',['Nghe các nhân vật nói chuyện','Đến lượt bạn, chọn một phương án','Xem chuyện diễn ra tiếp theo lựa chọn đó'],'Chọn chưa hợp lý thì quay lại chọn cách khác.'],
 khaosat:['nhi',['Chọn câu trả lời đúng với bạn','Ô chữ có thể bỏ trống','Bấm Gửi phiếu để học tiếp'],''],
 ph:['hien',['Điền từng ô cho dự án của chính bạn','Chưa có dự án thì điền thử cho nhóm khoai sấy','Bấm in hoặc lưu lại để mang tới buổi lớp'],'Nội dung tự lưu trên máy của bạn.'],
-dolap:['dat',['Lấy gói bánh quy với cái thước','Đo rồi gõ số vào bảng','Nhờ một người khác đo lại, so hai cột'],'Chưa có bánh thì đo năm cái cúc áo hay năm hạt lạc cũng được.'],
+dolap:['dat',['Chuẩn bị đồ như lời dặn trên màn hình','Đo hoặc chấm điểm rồi gõ số vào bảng','So các hàng số, viết một câu kết luận'],'Chưa có đồ thì để tới tối làm, số đã gõ vẫn còn đấy.'],
 tuluan:['hien',['Đọc câu hỏi','Viết như đang kể cho bạn cùng nhóm','Bấm Xem gợi ý rồi sửa lại nếu cần'],'Bài viết tự lưu trên máy của bạn.'],
 kt:['hien',['Trả lời lần lượt từng câu','Chọn sai thì đọc gợi ý, chọn lại','Xong câu cuối thì xem kết quả'],'Muốn xem lại bài, bấm vào phần tương ứng ở mục lục.']};
 const huongDan=(ten,loai,batDau)=>{const h=HDAN[loai];if(!h)return batDau();const[lo,tua]=ten.includes(': ')?ten.split(': '):['',ten];$('hoi').innerHTML=`<div class="hdan"><img src="nv/${h[0]}-noi.webp" alt=""><div>${lo?`<p class="loai">${lo}</p>`:''}<h2>${tua}</h2><ol>${h[1].map(x=>`<li>${x}</li>`).join('')}</ol>${h[2]?`<p class="n">${h[2]}</p>`:''}<button type="button" class="nut">Bắt đầu</button></div></div>`;$('hoi').querySelector('.nut').onclick=()=>{$('hoi').innerHTML='';batDau()}};
