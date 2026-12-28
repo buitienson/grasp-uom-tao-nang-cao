@@ -6,7 +6,7 @@ const lich10=()=>{const T=[6,7,8,9,10,11],H=[['Khoai',['Cô Bảy','Bác Thìn',
 const thu10=o=>o.p*1000*o.b*(1-o.f/100),tra10=o=>o.c*20000+494000,con10=o=>thu10(o)-tra10(o);
 const nx10=R=>{const a=R[0],b=R[1];if(!a||!b)return a||b?'Đã ghi xong một trên hai hàng.':'';return`Trung bình mọi người đoán món này giá ${le10(a.tb,10)} nghìn đồng, còn tự mình mua thì chịu trả ${le10(b.tb,10)} nghìn. `+(b.tb<a.tb?'Lần sau hỏi giá, bạn đừng chỉ hỏi món này đáng bao nhiêu tiền.':'Người được hỏi trả bằng hoặc hơn giá họ đoán, bạn xem có phải toàn người quen đang nể mình không.')};
 BAI({
-ten:'Bán thử tại địa phương và chuẩn bị hồ sơ OCOP',ra:'Sổ bán thử của đội, bảng tự chấm OCOP có ghi chỗ còn thiếu và kế hoạch sáu tháng',
+ten:'Bán thử tại địa phương và chuẩn bị hồ sơ OCOP',ra:'Sổ bán thử, bảng tự chấm OCOP và kế hoạch sáu tháng',
 gio:'20 phút nghe, 25 phút hoạt động',muc:['Viết kế hoạch bán thử có số gói, chỗ bán, giá, kèm mức làm tiếp và mức dừng trước khi bán.','Tính tiền còn lại ở từng chỗ bán sau khi trừ phần giữ lại, công bán và hàng trả lại.','Xem sản phẩm của đội đã có gì, còn thiếu gì theo ba phần của bộ tiêu chí OCOP, rồi xếp việc cho sáu tháng.'],
 canh:[
 {ten:'Kết quả bán thử ở hội chợ và cửa hàng chị Hà',buoc:[
