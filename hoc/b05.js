@@ -228,7 +228,7 @@ V('Chị Hà','Khách cầm gói lên thì nhìn cái túi trước. Túi của 
 V('','Vy lật gói khoai lại xem, đúng là chỉ có mỗi con tem đánh số. Bài 6, nhóm sẽ làm nhãn cho gói khoai, và tìm xem trên nhãn bắt buộc phải ghi những gì.'),
 ]}
 ],
-tt:{2:[['ts','Quiz 1: Tính số gói từ khoai đã gọt'],['do','Thực hành 1: Cân ba quả quýt']],3:[['xep','Quiz 2: Sổ chi của đội làm nến'],['pv','Tình huống 1: Hộp tiền thiếu 45.000 đồng']],4:['c1','Quiz 3: Số sổ tay nên in'],5:['c2','Quiz 4: Giảm giá thành hộp bút gỗ'],6:[['qd','Tình huống 2: Chị Hà hỏi giá sáu mươi gói'],['ph','Thực hành 2: Bảng giá thành của đội'],['tl','Câu hỏi tự luận']]},
+tt:{2:[['ts','Quiz 1: Tính số gói từ khoai đã gọt'],['do','Thực hành 1: Cân ba quả quýt']],3:[['xep','Quiz 2: Sổ chi của đội làm nến'],['pv','Tình huống 1: Hộp tiền thiếu 45.000 đồng']],4:['c1','Quiz 3: Số sổ tay nên in'],5:[['c2','Quiz 4: Giảm giá thành hộp bút gỗ'],['qd','Tình huống 2: Chị Hà hỏi giá sáu mươi gói'],['ph','Thực hành 2: Bảng giá thành của đội'],['tl','Câu hỏi tự luận']]},
 sauKt:['ks','Khảo sát ý kiến'],
 td:{
 ts:{k:'tinhso',de:'Tính số gói từ khoai đã gọt',n:'Kéo các thanh để xem nước trong khoai làm số gói thay đổi thế nào. Các số ở đây đều là số giả định.',tr:[['k','Khoai đã gọt đưa vào máy',1,50,1,5,v=>v+' kg'],['w','Nước trong khoai tươi',60,80,1,70,v=>v+'%'],['d','Nước trong khoai sấy xong',10,30,1,18,v=>v+'%'],['g','Mỗi gói',50,200,10,100,v=>v+' g']],

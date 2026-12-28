@@ -1,1 +1,1 @@
-const TEN=["Yêu cầu của sản phẩm và tiêu chí đạt","Thử công thức và vật liệu","An toàn thực phẩm, kiểm nghiệm và công bố sản phẩm","Thử với người dùng","Giá thành theo mẻ","Bao bì, nhãn hàng hóa và nhãn hiệu","Thuyết minh, minh chứng và trả lời hội đồng"],DS_TIENG=[];
+const TEN=["Yêu cầu của sản phẩm và tiêu chí đạt","Thử công thức và vật liệu","An toàn thực phẩm, kiểm nghiệm và công bố sản phẩm","Thử với người dùng","Giá thành theo mẻ","Bao bì, nhãn hàng hóa và nhãn hiệu","Thuyết minh, minh chứng và trả lời hội đồng","Làm lô nhỏ và kiểm soát chất lượng"],DS_TIENG=[];

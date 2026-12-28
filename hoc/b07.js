@@ -221,7 +221,7 @@ V('Đạt','Đâu, chắc tại cái quạt trong phòng thôi.'),
 V('','Hôm sau Đạt sốt, phải nằm nhà. Mẻ khoai thứ bảy thì đã hẹn rồi, nên Vy đi nhờ hai bạn cùng lớp vào làm thay. Bài 8, nhóm xem thử có sổ rồi thì người khác làm có ra đúng khoai của mình không.'),
 ]}
 ],
-tt:{1:['ts','Quiz 1: Đếm số người dùng thử qua hai buổi'],2:[['xep','Quiz 2: Phân loại câu trong hồ sơ bình tưới cây'],['do','Thực hành 1: Bấm giờ tìm giấy tờ trước và sau khi đánh số']],3:['c1','Quiz 3: Chọn câu hỏi về viên bọc hạt giống'],4:['pv','Tình huống 1: Ảnh mẻ 29 ghi sai ngày chụp'],5:['c2','Quiz 4: Trả lời câu hỏi về phần chưa thử của app'],6:[['qd','Tình huống 2: Sổ tưới chậu của Khánh thiếu ngày 9'],['ph','Thực hành 2: Bảng đối chiếu số liệu của đội'],['tl','Câu hỏi tự luận']]},
+tt:{1:['ts','Quiz 1: Đếm số người dùng thử qua hai buổi'],2:[['xep','Quiz 2: Phân loại câu trong hồ sơ bình tưới cây'],['do','Thực hành 1: Bấm giờ tìm giấy tờ trước và sau khi đánh số']],3:['c1','Quiz 3: Chọn câu hỏi về viên bọc hạt giống'],4:['pv','Tình huống 1: Ảnh mẻ 29 ghi sai ngày chụp'],5:[['c2','Quiz 4: Trả lời câu hỏi về phần chưa thử của app'],['qd','Tình huống 2: Sổ tưới chậu của Khánh thiếu ngày 9'],['ph','Thực hành 2: Bảng đối chiếu số liệu của đội'],['tl','Câu hỏi tự luận']]},
 sauKt:['ks','Khảo sát ý kiến'],
 td:{
 ts:{k:'tinhso',de:'Đếm số người dùng thử qua hai buổi',n:'Kéo các thanh để xem số lượt và số người khác nhau bao nhiêu. Thành viên đội chỉ tính ở buổi một. Các số ở đây đều là số giả định.',tr:[['a','Buổi một',5,60,1,24,v=>v+' người'],['b','Buổi hai',5,60,1,18,v=>v+' người'],['t','Đến cả hai buổi',0,30,1,7,v=>v+' người'],['d','Thành viên đội cũng dùng thử',0,5,1,3,v=>v+' người']],
