@@ -378,3 +378,4 @@ body:not(.dangphat) .tgi{animation-play-state:paused}
 .ruongkhoai,.hoicho{background:url(anh/giay.webp),linear-gradient(#b9d8d6,#f1e6c4 62%,#cfd3a0 62%);background-blend-mode:multiply}
 .ruongkhoai .giua>s{background:url(anh/giay.webp),linear-gradient(#98a35f 0 30px,#a97b50 30px);background-blend-mode:multiply}
 .hoicho .giua>s{background:url(anh/giay.webp),linear-gradient(#c9ab7c 0 34px,#d8bd8a 34px);background-blend-mode:multiply}
+#muc button,#muc .phu{grid-template-columns:33px minmax(0,1fr) auto;column-gap:5px}#chon{text-overflow:ellipsis}@media(max-width:480px){#chon{max-width:66vw}}
