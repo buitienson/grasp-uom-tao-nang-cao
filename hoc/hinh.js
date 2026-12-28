@@ -4,7 +4,7 @@ const M=(m,f)=>m.map((x,i)=>f(x,i)).join(''),di=i=>`data-i="${i}"`,hv=x=>x.a?anh
 const sv=(w,h,s)=>`<svg class="ve" viewBox="0 0 ${w} ${h}">${s}</svg>`,tx=(x,y,t,c='',a='middle')=>`<text x="${x}" y="${y}" class="${c}" text-anchor="${a}">${t}</text>`;
 const so_=s=>{const q=/^([\d.,/%]+(?:-[\d.,]+%?)?)\s*(.*)$/.exec(s);return q&&q[2]?`<b class="s${q[1].length>6?1:0}">${q[1]}<small>${q[2]}</small></b>`:`<b class="s${s.length>7?1:0}">${s}</b>`};
 // cảnh truyện: c nền chụp từ quán giấy, ai nhân vật đứng, l lời thoại [tên, lời, giấy nhớ]
-const NVT={Vy:'vy','Đạt':'dat',Nhi:'nhi','Khánh':'khanh','Tí':'ti','Bà ngoại':'bangoai','Cô Hiền':'hien','Chị Hà':'ha'},TENV=Object.fromEntries(Object.entries(NVT).map(x=>[x[1],x[0]])),banV=()=>L.vai||'yen';
+const NVT={'Bác Thìn':'thin','Cô Bảy':'bay',Vy:'vy','Đạt':'dat',Nhi:'nhi','Khánh':'khanh','Tí':'ti','Bà ngoại':'bangoai','Cô Hiền':'hien','Chị Hà':'ha'},TENV=Object.fromEntries(Object.entries(NVT).map(x=>[x[1],x[0]])),banV=()=>L.vai||'yen';
 // đồ vật giấy, chưa có ảnh thì dùng nét vẽ
 const vat=n=>typeof DO=='object'&&DO.has(n)?`<img class="do" src="do/${n}.webp" alt="">`:ic(n);
 const HINH={
